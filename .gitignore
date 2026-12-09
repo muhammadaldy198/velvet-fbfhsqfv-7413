@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+still-*.png
+*.silent.mp4
